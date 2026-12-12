@@ -416,14 +416,16 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 
 .post-content a {
-  color: var(--ink);
-  background-image: linear-gradient(var(--accent-soft), var(--accent-soft));
-  background-size: 100% 1px;
-  background-repeat: no-repeat;
-  background-position: 0 1.08em;
-  text-decoration: none;
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
 }
-.post-content a:hover { color: var(--accent); background-color: var(--highlight); }
+.post-content a:hover {
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+}
 
 .post-content ul, .post-content ol { margin: 0 0 1.35em; padding-left: 1.3em; }
 .post-content li { margin-bottom: 0.5em; }
